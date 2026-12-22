@@ -1,0 +1,22 @@
+{
+  "nome": "Frontend",
+  "time_ado": "Frontend - Outbound Cloud Product",
+  "time_id": "deb67c30-0517-4cfd-a9e5-2aec6cd25ba5",
+  "tipos_trabalho": [
+    "Task",
+    "Bug",
+    "Bug API",
+    "Bug ABAP"
+  ],
+  "tipos_demanda": [
+    "Product Backlog Item"
+  ],
+  "query_itens": "036fabc4-1873-4112-8ae8-25a09c4eac19",
+  "queries": {
+    "Impedimentos Fora da Sprint": "7f21047d-e538-4ecd-932c-c84339f47890",
+    "Bugs": "f67982df-5022-4ebe-9547-6f6adacddbb8",
+    "Em Refinamento": "2c300911-a991-46ac-81ea-16988ae975c7",
+    "Aguardando Homologação": "a67badd1-fa30-48aa-a308-114d9371e516",
+    "Aguardando Deploy PRD": "e0cef545-6d12-4c93-8e3b-a48c44ad5c2d"
+  }
+}
