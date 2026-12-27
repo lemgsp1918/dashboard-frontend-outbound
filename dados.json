@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:22:13-03:00",
+  "atualizado_em": "2026-12-27T10:46:53-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Frontend)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -164,9 +164,13 @@
     ],
     "Capacidade": [
       ["Pessoa", "Dedicação (%)", "Dias de Ausência"],
+      ["Carlos Rabelo", 0, 0],
       ["Igor Carvalho", 116.67, 0],
+      ["Jonatas Oliveira", 0, 0],
+      ["Leonardo Cândido", 0, 0],
       ["Lucas Pires", 33.33, 0],
-      ["Luis Braga", 33.33, 0]
+      ["Luis Braga", 33.33, 0],
+      ["Milena Ciribele", 0, 0]
     ],
     "Alertas_Status": [
       ["Chave", "Status", "Observação", "Responsável", "Data"]
