@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-25T14:58:36-03:00",
+  "atualizado_em": "2026-12-27T10:09:17-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Frontend)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -61,16 +61,17 @@
       ["Aguardando Deploy PRD", 0]
     ],
     "Indicadores de Produto": [
-      ["Indicador", "Valor Atual", "Meta", "Unidade"],
-      ["Percentual de Completude de Features", "", 100, "%"],
-      ["Features Entregues no Trimestre", "", "", "itens"]
+      ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
+      ["Total de Features", 4, "", "", "0 concluídas, 4 em aberto"],
+      ["Percentual de Completude de Features", 0.0, 100, "%", "0 de 4 Features concluídas. Cards encerrados: 5 de 18"],
+      ["Features Entregues no Trimestre", "", "", "itens", ""]
     ],
     "Features": [
-      ["ID", "Título", "Status", "Progresso", "Link"],
-      [107, "Nova Visualização Página Outbound", "Waiting Approved PRD", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/107/?view=edit"],
-      [113, "Novas Funcionalidades", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/113/?view=edit"],
-      [121, "Configurações do Módulo", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/121/?view=edit"],
-      [3459, "Melhorias", "New", "", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3459/?view=edit"]
+      ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
+      [107, "Nova Visualização Página Outbound", "Waiting Approved PRD", 33, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/107/?view=edit", 2, 6],
+      [113, "Novas Funcionalidades", "New", 50, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/113/?view=edit", 1, 2],
+      [121, "Configurações do Módulo", "New", 25, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/121/?view=edit", 1, 4],
+      [3459, "Melhorias", "New", 17, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3459/?view=edit", 1, 6]
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
