@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T16:45:05-03:00",
+  "atualizado_em": "2026-12-29T17:45:05-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Frontend)",
   "nao_atualizados": [],
   "features_descartadas": [],
@@ -13,21 +13,21 @@
       ["Nome da Sprint", "FRONT VOUT 26.12.2", ""],
       ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Frontend%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Frontend/FRONT%20VOUT%2026.12.2", ""],
       ["Data Início", "2026-12-21", ""],
-      ["Data Fim", "2026-12-31", ""],
+      ["Data Fim", "2026-12-29", ""],
       ["Dia Atual", 5, ""],
-      ["Total de Dias", 6, ""],
+      ["Total de Dias", 5, ""],
       ["Impedimentos (qtd.)", 0, ""],
-      ["A Fazer (qtd.)", 1, ""],
-      ["Em Andamento (qtd.)", 8, ""],
+      ["A Fazer (qtd.)", 0, ""],
+      ["Em Andamento (qtd.)", 0, ""],
       ["Concluído (qtd.)", 15, ""],
-      ["Horas Trabalhadas", 77.85, ""],
+      ["Horas Trabalhadas", 70, ""],
       ["Horas Planejadas", 58, ""],
-      ["% Tempo Decorrido", "83,3%", ""],
-      ["Total de Itens", 24, ""],
-      ["% A Fazer", "4,2%", ""],
-      ["% Em Andamento", "33,3%", ""],
-      ["% Concluído", "62,5%", ""],
-      ["% Horas Utilizadas", "134,2%", ""]
+      ["% Tempo Decorrido", "100,0%", ""],
+      ["Total de Itens", 15, ""],
+      ["% A Fazer", "0,0%", ""],
+      ["% Em Andamento", "0,0%", ""],
+      ["% Concluído", "100,0%", ""],
+      ["% Horas Utilizadas", "120,7%", ""]
     ],
     "Impedimentos": [
       ["Nome do Impedimento", "Item / Contexto Relacionado", "Dias Bloqueado"]
@@ -35,16 +35,15 @@
     "Burndown": [
       ["Dia", "Esforço Ideal (horas)", "Esforço Real (horas)", "Desvio (Real - Ideal)"],
       ["D1", 58, 0, -58],
-      ["D2", 46.4, 0, -46.4],
-      ["D3", 34.8, 0, -34.8],
-      ["D4", 23.2, 0, -23.2],
-      ["D5", 11.6, 0, -11.6],
-      ["D6", 0.0, "", ""]
+      ["D2", 43.5, 0, -43.5],
+      ["D3", 29.0, 0, -29],
+      ["D4", 14.5, 0, -14.5],
+      ["D5", 0.0, 0, 0]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
       ["Front VOUT 26.12.1", 18, 86.02, 0, 7, 93.02, "517%"],
-      ["FRONT VOUT 26.12.2", 58, 77.85, 0, 0, 77.85, "134%"]
+      ["FRONT VOUT 26.12.2", 58, 70, 0, 0, 70, "121%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"]
@@ -57,42 +56,35 @@
       ["Impedimentos Fora da Sprint", 0],
       ["Bugs", 0],
       ["Em Refinamento", 0],
-      ["Aguardando Homologação", 0],
+      ["Aguardando Homologação", 6],
       ["Aguardando Deploy PRD", 0]
     ],
     "Indicadores de Produto": [
       ["Indicador", "Valor Atual", "Meta", "Unidade", "Detalhe"],
       ["Total de Features", 4, "", "", "0 concluídas, 4 em aberto"],
-      ["Percentual de Completude de Features", 0.0, 100, "%", "0 de 4 Features concluídas. Cards encerrados: 5 de 18"],
+      ["Percentual de Completude de Features", 0.0, 100, "%", "0 de 4 Features concluídas. Cards encerrados: 5 de 17"],
       ["Features Entregues no Trimestre", 0, "", "itens", "4º trimestre de 2026 (out. a dez.)"]
     ],
     "Features": [
       ["ID", "Título", "Status", "Progresso", "Link", "Cards Encerrados", "Cards Total"],
-      [107, "Nova Visualização Página Outbound", "Waiting Approved PRD", 33, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/107/?view=edit", 2, 6],
+      [107, "Nova Visualização Página Outbound", "Waiting Approved PRD", 40, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/107/?view=edit", 2, 5],
       [113, "Novas Funcionalidades", "New", 50, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/113/?view=edit", 1, 2],
       [121, "Configurações do Módulo", "New", 25, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/121/?view=edit", 1, 4],
       [3459, "Melhorias", "New", 17, "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_workitems/edit/3459/?view=edit", 1, 6]
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
-      [116, "Relatório Download em Massa", "Product Backlog Item", "Revisão/Teste", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 113, "", "", "", "", "2026-07-01 15:00", "2026-12-07 18:32", "", "2026-12-01", "2026-12-18 16:12", "", "", "2026-12-18 16:12", 750000000.0, "", ""],
-      [196, "[BACK] Evolução do Monitor de Status SEFAZ", "Product Backlog Item", "Revisão/Teste", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 194, "", "", "", "", "2026-07-03 13:53", "", "", "2026-12-21", "2026-12-18 16:13", "", "Refinamento", "2026-12-18 16:13", 1999995017.0, "", ""],
-      [2965, "Dashboard Outbound", "Product Backlog Item", "Revisão/Teste", "Jonatas Oliveira", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-10-27 19:37", "2026-12-16 13:11", "", "2026-12-01", "2026-12-18 16:08", "", "Refinamento", "2026-12-18 16:08", 749945229.0, "", ""],
-      [3468, "Config Módulo - Classificação tributaria", "Product Backlog Item", "Revisão/Teste", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 121, "", "", "", "", "2026-11-11 17:45", "", "", "2026-12-21", "2026-12-18 16:13", "", "Refinamento", "2026-12-18 16:13", 1999997556.0, "", ""],
+      [196, "[BACK] Evolução do Monitor de Status SEFAZ", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 194, "", "", "", "", "2026-07-03 13:53", "2026-12-29 17:40", "", "2026-12-21", "2026-12-29 17:40", "", "Refinamento", "2026-12-29 17:40", 1999995017.0, "", ""],
+      [2965, "Dashboard Outbound", "Product Backlog Item", "Aguardando Validação HOM", "Jonatas Oliveira", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-10-27 19:37", "2026-12-29 17:40", "", "2026-12-01", "2026-12-29 17:40", "", "Refinamento", "2026-12-29 17:40", 749945229.0, "", ""],
       [3469, "TDD - Análise Técnica", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3468, "", "", "", "", "2026-11-11 17:49", "2026-11-17 13:56", "2026-12-23 11:37", "2026-12-21", "2026-12-23 11:37", "", "", "2026-12-23 11:37", "", "", ""],
-      [3470, "Gestão de Informativos – Cadastro e Publicação de Comunicados", "Product Backlog Item", "Revisão/Teste", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-11-11 18:35", "2026-12-16 13:12", "", "2026-12-01", "2026-12-18 16:13", "", "Refinamento", "2026-12-18 16:13", 937500000.0, "", ""],
+      [3470, "Gestão de Informativos – Cadastro e Publicação de Comunicados", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-11-11 18:35", "2026-12-29 17:40", "", "2026-12-01", "2026-12-29 17:40", "", "Refinamento", "2026-12-29 17:40", 937500000.0, "", ""],
       [3471, "TDD - Análise Técnica", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 4.0, 4.0, "", "", "2026-11-11 18:36", "2026-12-09 17:10", "2026-12-21 16:30", "2026-12-01", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
       [3821, "TDD - Análise Técnica", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 2965, 4.0, 28.0, "", "", "2026-11-23 17:55", "2026-12-03 15:41", "2026-12-18 16:26", "2026-12-01", "2026-12-21 15:27", "", "", "2026-12-18 16:26", "", "", ""],
       [3973, "BACK - TDD - Análise tecnica", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 196, 6.0, 7.0, "", "", "2026-11-30 22:06", "2026-12-02 15:52", "2026-12-21 17:10", "2026-12-21", "2026-12-21 17:10", "", "", "2026-12-21 17:10", "", "", ""],
-      [3974, "[FRONT] Evolução da Tela do Monitor de Status Sefaz", "Product Backlog Item", "Revisão/Teste", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-11-30 22:29", "", "", "2026-12-21", "2026-12-18 16:13", "", "Refinamento", "2026-12-18 16:13", 1999997507.0, "", ""],
+      [3974, "[FRONT] Evolução da Tela do Monitor de Status Sefaz", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-11-30 22:29", "2026-12-29 17:40", "", "2026-12-21", "2026-12-29 17:40", "", "Refinamento", "2026-12-29 17:40", 1999997507.0, "", ""],
       [4076, "FRONT - TDD - Análise técnica", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3974, 4.0, 7.0, "", "", "2026-12-03 11:03", "2026-12-11 16:31", "2026-12-21 17:10", "2026-12-21", "2026-12-21 17:10", "", "", "2026-12-21 17:10", "", "", ""],
-      [4131, "[Documentos Fiscais] Implementação da Tela de Consulta de Documentos CT-e", "Product Backlog Item", "Revisão/Teste", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 107, "", "", "", "", "2026-12-07 17:58", "2026-12-07 17:58", "", "2026-12-07", "2026-12-18 16:12", "", "Deploy em Produção", "2026-12-18 16:12", 749986307.0, "", ""],
+      [4131, "[Documentos Fiscais] Implementação da Tela de Consulta de Documentos CT-e", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 107, "", "", "", "", "2026-12-07 17:58", "2026-12-29 17:40", "", "2026-12-07", "2026-12-29 17:40", "", "Deploy em Produção", "2026-12-29 17:40", 749986307.0, "", ""],
       [4184, "Validação de funcionalidade", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 4131, 1.0, 1.0, "", "", "2026-12-09 11:34", "2026-12-09 11:34", "2026-12-18 16:26", "2026-12-10", "2026-12-18 16:26", "", "", "2026-12-18 16:26", "", "", ""],
-      [4235, "BKT-02 · [Buckets] document-service: leitura com credencial e link assinado dos documentos", "Task", "Em Testes Técnicos", "Lucas Pires", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 116, 3.0, 2.17, 0.0, "", "2026-12-11 16:46", "2026-12-14 10:48", "", "2026-12-14", "2026-12-18 16:59", "", "", "2026-12-18 16:59", "", "", ""],
-      [4236, "BKT-03 · [Buckets] document-service: link assinado do ZIP e reaproveitamento do pedido", "Task", "Em Testes Técnicos", "Lucas Pires", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 116, 1.0, 1.17, 0.0, "", "2026-12-11 16:47", "2026-12-15 08:06", "", "2026-12-14", "2026-12-18 17:04", "", "", "2026-12-18 17:04", "", "", ""],
-      [4237, "BKT-04 · [Buckets] outbound-integration-service: impressão lê com credencial", "Task", "Em Testes Técnicos", "Lucas Pires", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 116, 2.0, 1.17, 0.0, "", "2026-12-11 16:47", "2026-12-15 08:14", "", "2026-12-14", "2026-12-18 17:05", "", "", "2026-12-18 17:05", "", "", ""],
-      [4238, "BKT-05 · [Buckets] dfe-mass-download-job: ZIP completo, sem ACL e chaves alinhadas", "Task", "Em Testes Técnicos", "Lucas Pires", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 116, 2.0, 2.17, 0.0, "", "2026-12-11 16:48", "2026-12-15 08:34", "", "2026-12-14", "2026-12-18 17:13", "", "", "2026-12-18 17:13", "", "", ""],
-      [4239, "BKT-06 · [Buckets] lambda-dfe-approved-xml: região do destino e falha da resposta do NF-e (", "Task", "Em Testes Técnicos", "Lucas Pires", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 116, 1.0, 1.17, 0.0, "", "2026-12-11 16:48", "2026-12-15 08:29", "", "2026-12-14", "2026-12-18 17:16", "", "", "2026-12-18 17:16", "", "", ""],
       [4270, "Tela de gestão de templates", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 4.0, 4.0, "", "", "2026-12-14 15:28", "2026-12-15 15:11", "2026-12-21 16:30", "2026-12-15", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
       [4271, "Tela de Listagem Administrativa de Informativos", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 4.0, 1.0, "", "", "2026-12-14 15:28", "2026-12-16 09:43", "2026-12-21 16:30", "2026-12-15", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
       [4272, "Tela de Cadastro e Edição de Informativos", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 4.0, 3.0, "", "", "2026-12-14 15:29", "2026-12-16 09:43", "2026-12-21 16:30", "2026-12-15", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
@@ -101,16 +93,8 @@
       [4275, "Domínio e CRUD de Templates de Módulos", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 3.0, 3.0, "", "", "2026-12-14 15:31", "2026-12-15 10:48", "2026-12-21 16:30", "2026-12-15", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
       [4276, "Domínio e CRUD administrativo de Informativos", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 5.0, 3.0, "", "", "2026-12-14 15:31", "2026-12-15 10:49", "2026-12-21 16:30", "2026-12-15", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
       [4277, "Endpoint de consumo elegível (/api/announcements/eligible)", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3470, 4.0, 3.0, "", "", "2026-12-14 15:32", "2026-12-16 14:37", "2026-12-21 16:30", "2026-12-15", "2026-12-21 16:30", "", "", "2026-12-21 16:30", "", "", ""],
-      [4483, "Ajustar download de documentos em detalhes do documento", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-12-21 11:15", "2026-12-21 11:18", "", "2026-12-21", "2026-12-21 11:22", "", "", "2026-12-21 11:18", "", "", ""],
-      [4484, "Ajustar download e detalhes de documentos", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 4483, 1.0, "", "", "", "2026-12-21 11:15", "2026-12-21 11:46", "2026-12-22 17:36", "2026-12-21", "2026-12-22 17:36", "", "", "2026-12-22 17:36", "", "", ""],
-      [4512, "Gestão de Informativos | Disparo de informativos por e-mail", "Product Backlog Item", "New", "Jonatas Oliveira", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-12-22 11:04", "", "", "2026-12-22", "2026-12-22 11:22", "", "", "2026-12-22 11:04", 1375000000.0, "", ""],
-      [4561, "[Documentos Fiscais] NF-e Implementação dos campos e impostos da Reforma tributaria", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-12-23 10:55", "2026-12-23 10:56", "", "2026-12-23", "2026-12-23 14:38", "", "", "2026-12-23 10:56", "", "", ""],
-      [4562, "[Documentos Fiscais] NFC-e Implementação dos campos e impostos da Reforma tributaria", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-12-23 11:01", "2026-12-23 11:01", "", "2026-12-23", "2026-12-23 11:01", "", "", "2026-12-23 11:01", "", "", ""],
-      [4563, "[Documentos Fiscais] NFS-e Implementação dos campos e impostos da Reforma tributaria", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3459, "", "", "", "", "2026-12-23 11:01", "2026-12-23 11:02", "", "2026-12-23", "2026-12-23 14:55", "", "", "2026-12-23 11:02", "", "", ""],
-      [4566, "Criação da visualização CST", "Task", "Em andamento", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 3468, "", "", "", "", "2026-12-23 11:24", "2026-12-29 10:46", "", "2026-12-23", "2026-12-29 10:46", "", "", "2026-12-29 10:46", "", "", ""],
-      [4570, "Implementação  campos RT", "Task", "Em andamento", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-12-23 14:37", "2026-12-23 15:05", "", "2026-12-24", "2026-12-23 15:05", "", "", "2026-12-23 15:05", "", "", ""],
-      [4571, "Implementar campos RT", "Task", "To Do", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-12-23 14:54", "", "", "2026-12-24", "2026-12-23 14:54", "", "", "2026-12-23 14:54", "", "", ""],
-      [4585, "frontend-outbound - PRD - [cliente] - MG e GO - Erro 400 ao filtrar por Inconsistência", "Bug API", "Revisão Técnica", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 108, "", "", "", "", "2026-12-28 12:37", "2026-12-28 14:19", "", "2026-12-28", "2026-12-28 14:44", "", "", "2026-12-28 14:44", "", "", ""]
+      [4483, "Ajustar download de documentos em detalhes do documento", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", "", "", "", "", "", "2026-12-21 11:15", "2026-12-21 11:18", "", "2026-12-21", "2026-12-29 17:40", "", "", "2026-12-29 17:40", "", "", ""],
+      [4484, "Ajustar download e detalhes de documentos", "Task", "Done", "Igor Carvalho", "OUTBOUND\\Frontend", "FRONT VOUT 26.12.2", 4483, 1.0, "", "", "", "2026-12-21 11:15", "2026-12-21 11:46", "2026-12-22 17:36", "2026-12-21", "2026-12-22 17:36", "", "", "2026-12-22 17:36", "", "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
@@ -130,13 +114,13 @@
       ["2026-12-22", "FRONT VOUT 26.12.2", 59, 77.85, 0, 9, 0],
       ["2026-12-23", "FRONT VOUT 26.12.2", 59, 77.85, 0, 12, 0],
       ["2026-12-28", "FRONT VOUT 26.12.2", 59, 77.85, 0, 12, 0],
-      ["2026-12-29", "FRONT VOUT 26.12.2", 59, 77.85, 0, 12, 0]
+      ["2026-12-29", "FRONT VOUT 26.12.2", 50, 70, 0, 6, 0]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
       ["Data de referência", "", "Data usada nos cálculos (vazio = hoje). Útil para fechar a Review de uma sprint passada."],
       ["Data início da sprint", "2026-12-21", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
-      ["Data fim da sprint", "2026-12-31", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Data fim da sprint", "2026-12-29", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
       ["Estados concluídos", "done, closed, concluido, concluida, fechado, finalizado", "Separe por vírgula. Estados que significam \"pronto\"."],
       ["Estados em andamento", "active, in progress, em andamento, em testes técnicos, revisão técnica, doing, em desenvolvimento, em teste, resolved, desenvolvimento, revisão/teste, aguardando testes, aguardando validação hom, aguardando aprovação prd, aprovado para produção, em elaboração tdd, em análise", "Separe por vírgula."],
       ["Estados não iniciados", "new, to do, todo, a fazer, approved, committed, proposed, aberto, pronta para sprint, backlog, aguardando desenvolvimento, análise/refinamento", "Separe por vírgula."],
